@@ -13,7 +13,7 @@ git fetch --all
 git checkout github/8.x-1.x
 git filter-branch --subdirectory-filter d8/modules/custom/dmaps HEAD
 git checkout -b filtered
-git log  # (Here you need to get latest commit HASH and first commit not included to podarok@git.drupal.org:project/dmaps.git yet)
+git log  # (Here you need to get latest commit HASH and first commit HASH not included to podarok@git.drupal.org:project/dmaps.git yet)
 git checkout 8.x-1.x
 git cherry-pick LATEST_HASH HASH_NOT_INCLUDED_TO_DRUPAL_ORG_REPO
 git push origin 8.x-1.x
